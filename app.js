@@ -1,9 +1,10 @@
+require('dotenv').config()
 const express = require('express')
 const app = express();
-const port = 3000;
+const port = process.env.PUERTO || 3000;
 app.get("/", (_, res) => {
-res.send('Aprendicez ficha 340718X');
+res.send('Aprendices ficha 3407182');
 });
 app.listen(port, () => {
-console.log( `Servidor en funcionamiento en el puerto: `);
+console.log( `Servidor en funcionamiento en el puerto: ${port}`);
 });
