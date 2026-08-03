@@ -1,11 +1,14 @@
 import express from 'express'; 
 import {configDotenv} from "dotenv"
 configDotenv()
+
 const app = express();
 const port = process.env.PUERTO || 3000;
+
 app.get("/", (_, res) => {
-res.send('Aprendicez ficha 3407182');
+    res.send('Aprendicez ficha 3407182 - Tecnologo ADSO - 03/08/2026');
 });
+
 app.listen(port, () => {
 console.log( `Servidor en funcionamiento en el puerto: ${port}`);
 });
